@@ -1,0 +1,14 @@
+{
+  "_note": "What one post accepts through Pluggzy, checked December 2026. Pluggzy's post_options tool returns the live values for a connected account: trust it over this file. link: field = the app has its own place for the link, dead = a link in the caption can't be clicked, nothing = put it in the text.",
+  "instagram":  { "name": "Instagram (Business)", "link": "dead", "text": 2200, "images": 20, "video": true, "media": "required" },
+  "tiktok":     { "name": "TikTok", "link": "dead", "text": 2200, "images": 35, "video": true, "media": "required" },
+  "youtube":    { "name": "YouTube", "text": 5000, "title": 100, "title_required": true, "images": 0, "video": true, "media": "required" },
+  "linkedin":   { "name": "LinkedIn (personal)", "text": 3000, "images": 1, "video": true, "media": "optional" },
+  "facebook":   { "name": "Facebook Page", "text": 63206, "images": 20, "video": true, "media": "optional" },
+  "pinterest":  { "name": "Pinterest", "link": "field", "text": 800, "title": 100, "images": 1, "video": true, "media": "required" },
+  "threads":    { "name": "Threads", "text": 500, "images": 20, "video": true, "media": "optional" },
+  "x":          { "name": "X", "text": 280, "images": 20, "video": true, "media": "optional", "url_length": 23 },
+  "discord":    { "name": "Discord", "text": 2000, "title": 100, "images": 10, "video": true, "media": "optional" },
+  "wordpress":  { "name": "WordPress", "text": 100000, "title": 200, "title_required": true, "images": 1, "video": false, "media": "optional" },
+  "google":     { "name": "Google Business Profile", "link": "field", "text": 1500, "images": 1, "video": false, "media": "optional" }
+}

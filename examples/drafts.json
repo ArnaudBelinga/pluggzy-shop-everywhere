@@ -1,0 +1,6 @@
+{
+  "pinterest": { "title": "Handmade teal mug, a gift for tea lovers", "text": "A stoneware mug with a teal glaze, made by hand. It holds a big cup of tea and it fits in the dishwasher.", "images": 1, "link": "https://example.com/teal-mug?utm_source=pinterest&utm_medium=social&utm_campaign=teal-mug" },
+  "instagram": { "text": "We tested 14 glazes before this one. Swipe to see the first one, it was terrible.", "images": 3 },
+  "threads": { "text": "Coffee or tea first? This mug was made for the second group. https://example.com/teal-mug?utm_source=threads", "images": 1 },
+  "google": { "text": "New in the shop this week: the teal mug. Come and hold it, we're open until 7 PM.", "images": 1, "link": "https://example.com/teal-mug?utm_source=google" }
+}

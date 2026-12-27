@@ -1,0 +1,10 @@
+{
+  "name": "pluggzy-shop-everywhere",
+  "version": "1.0.0",
+  "description": "6 skills that take a product from your shop, write a version for each of your apps with a link back to the product page, and schedule it through Pluggzy once you say yes.",
+  "author": { "name": "Pluggzy", "url": "https://pluggzy.com" },
+  "homepage": "https://pluggzy.com",
+  "repository": "https://github.com/ArnaudBelinga/pluggzy-shop-everywhere",
+  "license": "MIT",
+  "keywords": ["ecommerce", "social media", "woocommerce", "etsy", "shopify", "product marketing", "pinterest", "instagram", "tiktok", "pluggzy"]
+}

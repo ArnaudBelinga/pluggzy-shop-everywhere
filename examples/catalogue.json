@@ -1,0 +1,19 @@
+{
+  "products": [
+    { "id": "1", "name": "Teal mug", "status": "active", "stock": 14 },
+    { "id": "2", "name": "Oak tray", "status": "active", "stock": 3 },
+    { "id": "3", "name": "Linen apron", "status": "active", "stock": 0 },
+    { "id": "4", "name": "Blue bowl", "status": "active", "stock": 9 },
+    { "id": "5", "name": "Green cups, set of 4", "status": "active" },
+    { "id": "6", "name": "Old catalogue", "status": "inactive", "stock": 40 },
+    { "id": "7", "name": "Tea towel", "status": "active", "stock": 22 },
+    { "id": "8", "name": "Honey spoon", "status": "active", "stock": 51 },
+    { "id": "9", "name": "Bread board", "status": "active", "stock": 6 },
+    { "id": "10", "name": "Milk jug", "status": "active", "stock": 11 }
+  ],
+  "history": [
+    { "id": "1", "date": "2026-12-02" },
+    { "id": "4", "date": "2027-01-05" },
+    { "id": "7", "date": "2026-10-20" }
+  ]
+}

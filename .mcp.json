@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pluggzy": { "type": "http", "url": "https://pluggzy.com/mcp" }
+  }
+}
