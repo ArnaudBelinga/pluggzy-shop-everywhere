@@ -1,6 +1,6 @@
 {
   "name": "pluggzy-shop-everywhere",
-  "description": "One product, every app: 6 skills and the Pluggzy MCP server.",
+  "description": "One product, every app: 8 skills and the Pluggzy MCP server.",
   "owner": { "name": "Pluggzy", "url": "https://pluggzy.com" },
   "plugins": [
     {

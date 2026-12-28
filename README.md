@@ -1,6 +1,6 @@
 # One product, every app
 
-Six skills that take a product from your shop and turn it into a post for each
+Eight skills that take a product from your shop and turn it into a post for each
 of your apps: Instagram, TikTok, YouTube, Pinterest, Facebook, Threads, LinkedIn,
 X, Discord, WordPress and your Google Business Profile.
 
@@ -61,16 +61,18 @@ mkdir -p ~/.claude/skills && cp -r pluggzy-shop-everywhere/skills/se-* ~/.claude
 **No terminal?** Open the `SKILL.md` you want in the [skills](skills) folder, copy
 it, and paste it at the start of a chat.
 
-## The six
+## The eight
 
-| command | what it does |
-| --- | --- |
-| [`/se-connect`](skills/se-connect/SKILL.md) | Connects your apps, and your store if you want |
-| [`/se-product`](skills/se-product/SKILL.md) | One product into a version per app, then schedules what you approve |
-| [`/se-new`](skills/se-new/SKILL.md) | Announces what just arrived in the shop |
-| [`/se-rotate`](skills/se-rotate/SKILL.md) | Picks the products of the week, so the whole shop gets seen |
-| [`/se-check`](skills/se-check/SKILL.md) | Says if a draft fits, and if a link is missing |
-| [`/se-report`](skills/se-report/SKILL.md) | Which products and which apps to push next |
+| name | command | what it does |
+| --- | --- | --- |
+| Product Posts | [`/se-product`](skills/se-product/SKILL.md) | One product into a version per app, then schedules what you approve |
+| Shop Scanner | [`/se-find`](skills/se-find/SKILL.md) | Says which products to post first, and why |
+| New Arrivals | [`/se-new`](skills/se-new/SKILL.md) | Announces what just arrived in the shop |
+| Product Picker | [`/se-rotate`](skills/se-rotate/SKILL.md) | Picks the products of the week, so the whole shop gets seen |
+| Shop Report | [`/se-report`](skills/se-report/SKILL.md) | Which products and which apps to push next |
+| Humanizer | [`/se-human`](skills/se-human/SKILL.md) | Takes the AI out of a text |
+| Robot Check | [`/se-check`](skills/se-check/SKILL.md) | Says if a draft fits, and if a link is missing |
+| Final Say | [`/se-connect`](skills/se-connect/SKILL.md) | Connects your apps, and waits for your yes |
 
 ## Sentences to copy
 
@@ -124,4 +126,6 @@ Customers writing to you on every app? See [pluggzy-all-inboxes](https://github.
 
 ## License
 
-[MIT](LICENSE). Not affiliated with any of the apps or shops above, OpenAI or Anthropic.
+[MIT](LICENSE). The humanizer started in
+[linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) by Jake
+Schincariol. Not affiliated with any of the apps or shops above, OpenAI or Anthropic.
